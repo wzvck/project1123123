@@ -1,0 +1,13 @@
+body {
+  font-size: Arial, Helvetica, sans-serif;
+  padding: 40px;
+  background-color: lightcyan;
+}
+
+button {
+  padding: 12px 20px;
+  background-color: black;
+  color: wheat;
+  border: none;
+  border-radius: 10px;
+}
